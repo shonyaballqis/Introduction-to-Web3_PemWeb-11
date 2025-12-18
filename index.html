@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Praktikum Web3 - Connect Wallet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Demo Praktikum Web3</h1>
+        <div class="wallet-status status-disconnected" id="global-status">Wallet belum terhubung</div>
+    </header>
+
+    <main class="connect-section" id="connect-section">
+        <p class="lead">Hubungkan wallet Anda dengan MetaMask.</p>
+        <button id="connectButton" class="button-primary">Connect MetaMask Wallet</button>
+        <p id="status-message" class="status-messeage">Wallet belum terhubung.</p>
+        <div id="wallet-info" class="wallet-info hidden">
+            <div class="label">Alamat wallet</div>
+            <div id="address-display" class="value"></div>
+            <div class="label">Jaringan</div>
+            <div id="network-display" class="value"></div>
+            <div class="label">Saldo</div>
+            <div id="balance-display" class="value"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

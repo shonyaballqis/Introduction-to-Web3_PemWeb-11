@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+    gap: 24px;
+}
+
+.page-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+h1 {
+    font-size: 2.25rem;
+    letter-spacing: 0.5px;
+}
+
+.wallet-status {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    background: #1e293b;
+    color: #cbd5e1;
+    border: 1px solid #1f2937;
+}
+
+.status-connected {
+    background: #0ea5e9;
+    color: #0b1220;
+    border-color: #38bdf8;
+}
+
+.connect-section {
+    background: #0b1220;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 28px 24px;
+    width: min(480px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.45);
+}
+
+.lead {
+    color: #94a3b8;
+}
+
+.button-primary {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: #0b1220;
+    border: none;
+    padding: 14px 22px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.button-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+    box-shadow: 0 12px 30px rgba(14, 165, 233, 0.35);
+}
+
+.button-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+.status-message {
+    min-height: 20px;
+    color: #94a3b8;
+}
+
+.status-message.success {
+    color: #34d399;
+}
+
+.status-message.error {
+    color: #f87171;
+}
+
+.wallet-info {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.wallet-info .label {
+    color: #9ca3af;
+    font-size: 0.9rem;
+    letter-spacing: 0.2px;
+}
+
+.wallet-info .value {
+    font-family: Consolas, 'SFMono-Regular', monospace;
+    word-break: break-all;
+    color: #e5e7eb;
+}
+
+.hidden {
+    display: none;
+}
